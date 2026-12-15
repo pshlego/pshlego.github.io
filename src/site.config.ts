@@ -11,7 +11,8 @@ export const site = {
 		{ title: "Home", path: "/" },
 		{ title: "About", path: "/about/" },
 		{ title: "Publications", path: "/collections/publications/" },
-		{ title: "Personal Notes", path: "/collections/personal-notes/" },
+		// Hidden until there are notes to show.
+		// { title: "Personal Notes", path: "/collections/personal-notes/" },
 	],
 	socials: [
 		{ label: "Email", icon: "email", href: "mailto:shpark@dblab.postech.ac.kr" },
