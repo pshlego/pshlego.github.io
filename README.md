@@ -9,6 +9,7 @@ All content lives in this repository as Markdown. **Push to `main` and GitHub Ac
 |---|---|---|
 | Home intro + photo | `src/content/pages/home.md` | `/` |
 | About | `src/content/pages/about.md` | `/about/` |
+| Experience | `src/content/pages/experience.md` | `/experience/` |
 | Publications | `src/content/publications/<slug>.md` | `/posts/<slug>/` |
 | News | `src/content/news/<date>-<name>.md` | home page |
 | Personal notes | `src/content/notes/<slug>.md` | `/posts/<slug>/` |
