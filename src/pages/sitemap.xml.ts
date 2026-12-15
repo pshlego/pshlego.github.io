@@ -5,7 +5,6 @@ export async function GET(context: APIContext) {
 	const paths = [
 		"/",
 		"/about/",
-		"/experience/",
 		"/collections/publications/",
 		"/collections/personal-notes/",
 		"/tags/",

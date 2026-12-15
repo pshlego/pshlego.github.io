@@ -37,6 +37,55 @@ _Feb. 2017 - Feb. 2019_
 
 ---
 
+### 💼 Experience
+
+#### Internship @ Microsoft
+
+**[Data, Knowledge, and Intelligence (DKI)](https://www.microsoft.com/en-us/research/group/data-knowledge-intelligence/) Team, Beijing, China**
+
+_Mar. 2026 - Sep. 2026_
+
+- Mentor: [Jue Zhang](https://www.microsoft.com/en-us/research/people/juezhang/)
+- Worked on automatic harness optimization for LLM agents ([AutoSaddler](/posts/autosaddler/), [ActiveSaddler](/posts/activesaddler/), [ParetoSaddler](/posts/paretosaddler/))
+
+---
+
+#### Internship @ Oracle Labs
+
+**Switzerland**
+
+_Jul. 2023 - Oct. 2023_
+
+- Developed an NL2SQL generation model for Oracle Database ([blog post](https://blogs.oracle.com/apex/post/generative-ai-apex-1))
+
+---
+
+#### Internship @ Samsung Electronics
+
+**Mobile eXperience (MX) Business, South Korea**
+
+_Jun. 2022 - Sep. 2022_
+
+- Developed an image-processing algorithm
+
+---
+
+#### Internship @ AMI Laboratory
+
+_Jun. 2021 - Jun. 2022_
+
+- Developed an end-to-end method for reconstructing an animatable 3D human mesh from a single cropped 2D image of a person
+
+---
+
+#### Internship @ Sellerhub
+
+_Jun. 2020 - Sep. 2020_
+
+- Served as a product manager at Sellerhub, a startup that provides a platform for managing online shopping mall integrations
+
+---
+
 ### 🏆 Honors and Awards
 
 #### 2025

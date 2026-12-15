@@ -10,7 +10,6 @@ export const site = {
 	nav: [
 		{ title: "Home", path: "/" },
 		{ title: "About", path: "/about/" },
-		{ title: "Experience", path: "/experience/" },
 		{ title: "Publications", path: "/collections/publications/" },
 		// Hidden until there are notes to show.
 		// { title: "Personal Notes", path: "/collections/personal-notes/" },
