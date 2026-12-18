@@ -17,7 +17,7 @@ authors:
   - Chetan Bansal
   - Qingwei Lin
   - Victor Rühle
-venue: arXiv preprint, 2026
+venue: ICLR 2027
 date: 2026-11-01
 tags: [Agents]
 image: ../../assets/publications/paretosaddler.png
